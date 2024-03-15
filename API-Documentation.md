@@ -13,9 +13,9 @@ GET /storedData
 ### Response
 The response is a JSON array containing information about all known sensors.
 
-### Example Request
+### Example Request via Postman or other Tools 
 ```bash
-curl -X GET https://localhost:8000/storedData
+GET https://localhost:8000/storedData
 ```
 
 ### Example Response
