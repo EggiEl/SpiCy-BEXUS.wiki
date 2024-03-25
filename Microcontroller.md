@@ -44,9 +44,16 @@ Das ist die verwendete Syntax:
 type/value:||char      | char      | char      | ":"       | char[16] | "\r" |
 function:  ||Command_A | Command_B | Command_C | Seperator | Param    | end
 ```
+
 * Status:
-* PID:
-* Disable:
+```
+type/value:||'s'       | 'r'       | 'o'       | ":"       | NoParm   | "\r" |
+function:  ||Command_A | Command_B | Command_C | Seperator | Param    | end
+```
+returns a 32bit integer which can be decoded to read out the status of the Module.
+
+PID:
+Disable:
 
 #### PID Controller
 ## UML Diagramm
