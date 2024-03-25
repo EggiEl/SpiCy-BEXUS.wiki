@@ -1,3 +1,1 @@
-```html
-iframe src="micorcontroller/Hardware/documentation/Motherboard_V4_25_3_24.pdf" width="100%" height="600px">
-</iframe>
+![](micorcontroller/Hardware/documentation/pictures/Motherboard_V4_25_3_24-1.png)
