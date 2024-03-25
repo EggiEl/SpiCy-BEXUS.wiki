@@ -1,1 +1,1 @@
-[Project Presentation](files/project-presentation.pdf "Project Presentation PDF")
+[[/images/path/to/image.ext|ALT TEXT]]
