@@ -1,10 +1,34 @@
 # Software
-Everything is written in C.
+Alles auf dem Microcontroller ist in C programmiert.
 #### Multithreading
+Rp2040 hat 2 kerne, zwischen denen die Last aufgeteilt wird.
 #### Temperature Probes
+Die 6 Proben werden durch einen Multiplexer angesteuert.
+Die gerade verbundene Probe wird an per ADC ausgelesen -> diese Spanung dann in ein Temperaturwert umgerechnet.
 #### Oxygen Probes
-#### struct Package
+
 #### Up/Downlink
+Für den Up/downlink werden alle daten in ein struct gespeichert. Das sieht so aus:
+`struct packet {  // struct_format L L 6L 6f 6f 6i i f 2i 80s
+  unsigned long id = 0;
+  unsigned long timestampPacket = 0;
+
+  unsigned long timestampOxy[6] = { 0 };
+
+  float oxigen[6] = { 0.0f };
+  float tempTube[6] = { 0.0f };
+
+  int heaterPWM[6] = { 0 };
+  int error = 0;
+
+  float tempCpu = analogReadTemp(3.3f);
+  unsigned long power[2] = { 0 };
+
+  char info[80] = { 0 };
+};`
+Jedes package hat eine individuelle id und ein timestamp -> Zeitpunkt der Erstellung.
+
+
 #### PID Controller
 ## UML Diagramm
 ![uml missing](https://github.com/EggiEl/SpiCy-BEXUS/blob/main/documentation/pictures_for_wiki/uCSoftware/UML.png)
