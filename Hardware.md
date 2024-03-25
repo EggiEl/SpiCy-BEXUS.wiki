@@ -1,1 +1,1 @@
-[[/images/path/to/image.ext|ALT TEXT]]
+[[micorcontroller\Hardware\documentation\sexyshreksy.jpg|ALT TEXT]]
