@@ -56,8 +56,8 @@ Returns:|| 'sro' | uint32_t status |  "\r" |
 ```
 uint32_t status is a  a 32bit integer which can be decoded to read out the status of the Module.
 ```
-|default 1 |sd init check | sd struct write check| sd struct read check |      cableTest     | TCP setup Check | HeaterTestAuto  |
-     31        30                  29                      28                      27                   26            25-19
+function:  ||default 1 |sd init check | sd struct write check| sd struct read check |      cableTest     | TCP setup Check | HeaterTestAuto  |
+pos of bit:||     31        30                  29                      28                      27                   26            25-19
 ```
 PID:
 Disable:
