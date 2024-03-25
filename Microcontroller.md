@@ -1,6 +1,13 @@
-## Code
+# Software
 ![uml missing](https://github.com/EggiEl/SpiCy-BEXUS/blob/main/documentation/pictures_for_wiki/uCSoftware/UML.png)
 stand 25.3.24
+
+# Hardware
+#### Prozessor
+Als Mikrokontroller wurde sich für den Rp2040 entschieden, bekannt von dem Raspberry pico.
+### Up/down Link
+### Heating
+### Power
 
 ## Circuit diagram
 ![-circuit diagramm missing](https://github.com/EggiEl/SpiCy-BEXUS/blob/main/documentation/pictures_for_wiki/ucHardware/pictures/Motherboard_V4_25_3_24-1.png)
