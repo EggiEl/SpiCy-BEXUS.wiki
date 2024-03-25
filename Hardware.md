@@ -1,1 +1,1 @@
-![](micorcontroller/Hardware/documentation/pictures/Motherboard_V4_25_3_24-1.png)
+![-circuit diagramm](micorcontroller/Hardware/documentation/pictures/Motherboard_V4_25_3_24-1.png)
