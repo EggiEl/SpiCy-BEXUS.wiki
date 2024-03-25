@@ -11,21 +11,21 @@ Everything is written in C.
 stand 25.3.24
 
 # Hardware
-#### Prozessor
+### Prozessor
 Als Mikrokontroller wurde sich für den Rp2040 entschieden, bekannt von dem Raspberry pico.
-#### Up/down Link
+### Up/down Link
 Ein W5500 Ethernet Chip handelt den lan link zur Groundstation.
-#### Heating
+### Heating
 Die Heizelemete werden an die Batteryspannung angeschlossen.
 In Serie zu ihnen liegen PROFET smart switches, die per PWM modulation gepowert sind.
 Sie schalten langsamer als richtige MOSFETs, aber sie begrenzen im Falle eines Kurzschlusses den Strom auf 200mA und gehen dadurch nicht kaputt.
 Zur Redudanz verwene ich zusätzlich noch eine weitere PTC sicherung pro Heizelement.
-#### Power
+### Power
 Die ca.30V der Battery werden per Buck converter zu 6V runtergeregelt und diese dann per LDO regulators zu 3V3 und 5V gewandelt.
-#### Temperature Probes
+### Temperature Probes
 Hier verwebed ich NTC probes. Über einen Mutiplexer kann man mit nur einem ADC Anschluss bis zu 6 Proben auslesen.
 Eine Opamp Schaltung verstärkt die über den Spannungsteiler gewonne Spannung um den ADC berreich optimal zu nutzen.
-#### Oxygen Probes
+### Oxygen Probes
 Hier haben wir 2 Optionen:
 - die Atlas liquid oxigen probes mit I2C protokoll, die einfacher zu implemetieren sind aber keine interen Temperatursensoren haben.
 - die Pre Saints proben, die über RS-486 communizieren weshalb die Kommunikation deutlich komplexer ausfällt. Sie besitze interene Temperature probes, sind aber auch deutlich teurer
