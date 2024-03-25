@@ -35,7 +35,11 @@ Jedes package hat eine individuelle id und ein timestamp -> Zeitpunkt der Erstel
 Alle andere Werte sind sebsterklärend.
 Interessant hier ist noch das array info[80].
 Hier werden Fehler und Anmerkungen und return Werte von upstream commands plaziert.
-Mehr zu diesen hier.
+Mehr zu diesen unter Commands.
+
+#### Commands
+* Status:
+* Disable:
 
 #### PID Controller
 ## UML Diagramm
