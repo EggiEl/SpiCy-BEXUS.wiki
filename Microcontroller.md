@@ -1,8 +1,8 @@
 # Software
 Alles auf dem Microcontroller ist in C programmiert.
-#### Multithreading
+* Multithreading
 Rp2040 hat 2 kerne, zwischen denen die Last aufgeteilt wird.
-#### Temperature Probes
+* Temperature Probes
 Die 6 Proben werden durch einen Multiplexer angesteuert.
 Die gerade verbundene Probe wird an per ADC ausgelesen -> diese Spanung dann in ein Temperaturwert umgerechnet.
 #### Oxygen Probes
