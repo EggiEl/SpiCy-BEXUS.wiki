@@ -39,7 +39,7 @@ Mehr zu diesen unter Commands.
 
 #### Commands
 Commands können verwendet werden um daten zu überschreieben oder auszulesen.
-Das ist die verwendete Syntax:
+Hier die allgemeine Syntax:
 ```
 type/value:||char      | char      | char      | ":"       | char[16] | "\r" |
 function:  ||Command_A | Command_B | Command_C | Seperator | Param    | end
