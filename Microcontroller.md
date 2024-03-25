@@ -50,8 +50,15 @@ function:  ||Command_A | Command_B | Command_C | Seperator | Param    | end
 type/value:||'s'       | 'r'       | 'o'       | ":"       | NoParm   | "\r" |
 function:  ||Command_A | Command_B | Command_C | Seperator | Param    | end
 ```
-returns a 32bit integer which can be decoded to read out the status of the Module.
-
+returns
+```
+Returns:|| 'sro' | uint32_t status |  "\r" |
+```
+uint32_t status is a  a 32bit integer which can be decoded to read out the status of the Module.
+```
+|default 1 |sd init check | sd struct write check| sd struct read check |      cableTest     | TCP setup Check | HeaterTestAuto  |
+     31        30                  29                      28                      27                   26            25-19
+```
 PID:
 Disable:
 
