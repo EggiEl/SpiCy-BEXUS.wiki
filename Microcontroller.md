@@ -20,8 +20,8 @@ Eine Opamp Schaltung verstärkt die über den Spannungsteiler gewonne Spannung u
 #### Oxygen Probes
 Hier haben wir 2 Optionen:
 - die Atlas liquid oxigen probes mit I2C protokoll, die einfacher zu implemetieren sind aber keine interen Temperatursensoren haben.
-- die Pre Saints proben, die über RS-486 communizieren weshalb die Kommunikation deutlich komplexer ausfällt. Sie besitze interene Temperature probes, sind aber auch DEUTLICH teurer
-Beide können durch Hardware acessed werden.
+- die Pre Saints proben, die über RS-486 communizieren weshalb die Kommunikation deutlich komplexer ausfällt. Sie besitze interene Temperature probes, sind aber auch deutlich teurer
+Hardware für beide Protokolle sind verbaut, ein Wechsel ist jederzeit möglich.
 
 ## Circuit diagram
 ![-circuit diagramm missing](https://github.com/EggiEl/SpiCy-BEXUS/blob/main/documentation/pictures_for_wiki/ucHardware/pictures/Motherboard_V4_25_3_24-1.png)
