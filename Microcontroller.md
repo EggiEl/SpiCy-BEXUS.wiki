@@ -8,9 +8,12 @@ Die gerade verbundene Probe wird an per ADC ausgelesen -> diese Spanung dann in 
 #### Oxygen Probes
 
 #### Up/Downlink
-Für den Up/downlink werden alle daten in ein struct gespeichert. 
-Das sieht so aus:
-```struct packet {  // struct_format L L 6L 6f 6f 6i i f 2i 80s
+Dieser funktioniert über ein TCP server, den die Groundstation hostet.
+Der Microcontroller verbindet sich zu demselben als Client.
+Für den Up/downlink werden alle zu übertragenden Daten in das struct "package" gespeichert. 
+
+```
+struct packet {  // struct_format L L 6L 6f 6f 6i i f 2i 80s
   unsigned long id = 0;
   unsigned long timestampPacket = 0;
 
@@ -26,9 +29,13 @@ Das sieht so aus:
   unsigned long power[2] = { 0 };
 
   char info[80] = { 0 };
-};`
+};
+```
 Jedes package hat eine individuelle id und ein timestamp -> Zeitpunkt der Erstellung.
-
+Alle andere Werte sind sebsterklärend.
+Interessant hier ist noch das array info[80].
+Hier werden Fehler und Anmerkungen und return Werte von upstream commands plaziert.
+Mehr zu diesen hier.
 
 #### PID Controller
 ## UML Diagramm
