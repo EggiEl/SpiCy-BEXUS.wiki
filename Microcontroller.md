@@ -32,6 +32,7 @@ Hier haben wir 2 Optionen:
 Hardware für beide Protokolle sind verbaut, ein Wechsel ist jederzeit möglich.
 
 ## Circuit diagramms
+Mit rotem X durchgestrichene Elemente sind nicht auf der Platine und nur zur Vollständigkeit/ dem Verständnis wegen eingezeichnet.
 ![-circuit diagramm missing](https://github.com/EggiEl/SpiCy-BEXUS/blob/main/documentation/pictures_for_wiki/ucHardware/pictures/Motherboard_V4_25_3_24-1.png)
 ![-circuit diagramm missing](https://github.com/EggiEl/SpiCy-BEXUS/blob/main/documentation/pictures_for_wiki/ucHardware/pictures/Motherboard_V4_25_3_24-2.png)
 ![-circuit diagramm missing](https://github.com/EggiEl/SpiCy-BEXUS/blob/main/documentation/pictures_for_wiki/ucHardware/pictures/Motherboard_V4_25_3_24-3.png)
