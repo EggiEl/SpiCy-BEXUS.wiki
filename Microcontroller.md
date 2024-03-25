@@ -1,4 +1,12 @@
 # Software
+Everything is written in C.
+#### Multithreading
+#### Temperature Probes
+#### Oxygen Probes
+#### struct Package
+#### Up/Downlink
+#### PID Controller
+## UML Diagramm
 ![uml missing](https://github.com/EggiEl/SpiCy-BEXUS/blob/main/documentation/pictures_for_wiki/uCSoftware/UML.png)
 stand 25.3.24
 
@@ -23,7 +31,7 @@ Hier haben wir 2 Optionen:
 - die Pre Saints proben, die über RS-486 communizieren weshalb die Kommunikation deutlich komplexer ausfällt. Sie besitze interene Temperature probes, sind aber auch deutlich teurer
 Hardware für beide Protokolle sind verbaut, ein Wechsel ist jederzeit möglich.
 
-## Circuit diagram
+## Circuit diagramms
 ![-circuit diagramm missing](https://github.com/EggiEl/SpiCy-BEXUS/blob/main/documentation/pictures_for_wiki/ucHardware/pictures/Motherboard_V4_25_3_24-1.png)
 ![-circuit diagramm missing](https://github.com/EggiEl/SpiCy-BEXUS/blob/main/documentation/pictures_for_wiki/ucHardware/pictures/Motherboard_V4_25_3_24-2.png)
 ![-circuit diagramm missing](https://github.com/EggiEl/SpiCy-BEXUS/blob/main/documentation/pictures_for_wiki/ucHardware/pictures/Motherboard_V4_25_3_24-3.png)
