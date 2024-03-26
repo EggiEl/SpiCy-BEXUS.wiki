@@ -1,4 +1,4 @@
-## Endpoint: `/storedData`
+# Endpoint: `/storedData`
 
 This endpoint delivers a list of all known sensors stored in the MongoDB database.
 
@@ -86,7 +86,7 @@ When mounting the UI component at the start of the experiment or when handling U
 ### Image Reference
 ![Sensor Image](https://github.com/EggiEl/SpiCy-BEXUS/assets/116878106/a09f3fda-50d2-49d3-abc0-431b924f79cc)
 
-## Endpoint: `/storedData_latest/:sensorname/:id`
+# Endpoint: `/storedData_latest/:sensorname/:id`
 
 ```bash
 GET /storedData_latest/:sensorname/:id
