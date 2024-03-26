@@ -70,7 +70,7 @@ stand 25.3.24
 
 # Hardware
 ### Prozessor
-Als Mikrokontroller wurde sich für den Rp2040 entschieden, bekannt von dem Raspberry pico.
+
 ### Up/down Link
 Ein W5500 Ethernet Chip handelt den lan link zur Groundstation.
 ### Heating
