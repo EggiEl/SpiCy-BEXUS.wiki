@@ -1,16 +1,18 @@
 # Software
-Alles auf dem Microcontroller ist in C programmiert.
+All code running on the Microcontroller is written in C/C++.
+Currently i am using the arduino ide with pico arduino packages, but i am planning to change to pico SDK for reliability purposes.
 ### Multithreading
-Rp2040 hat 2 kerne, zwischen denen die Last aufgeteilt wird.
+The Rp2040 has 2 cores, so the load will be splitted after some performance testing.
 ### Temperature Probes
-Die 6 Proben werden durch einen Multiplexer angesteuert.
-Die gerade verbundene Probe wird an per ADC ausgelesen -> diese Spanung dann in ein Temperaturwert umgerechnet.
+You are able to switch between the 6 temperature probes trough a multiplexer.
+After selecting the right one, it is connected to Vcc and a grounded resistor. The Voltage between those changes with the temperature of the probe and is read in trough a ADC pin and converted in a temperature value.
 #### Oxygen Probes
 
 #### Up/Downlink
-Dieser funktioniert über ein TCP server, den die Groundstation hostet.
-Der Microcontroller verbindet sich zu demselben als Client.
-Für den Up/downlink werden alle zu übertragenden Daten in das struct "package" gespeichert. 
+The up/downling is provided via BEXUS.
+Our project is using the payload as client and the groundstation as server.
+The client stays connected and will periodically send data down or recieve command from the groundstation.
+All data from the payload will be save in a struct named packet.
 
 ```
 struct packet {  // struct_format L L 6L 6f 6f 6i i f 2i 80s
@@ -31,15 +33,14 @@ struct packet {  // struct_format L L 6L 6f 6f 6i i f 2i 80s
   char info[80] = { 0 };
 };
 ```
-Jedes package hat eine individuelle id und ein timestamp -> Zeitpunkt der Erstellung.
-Alle andere Werte sind sebsterklärend.
-Interessant hier ist noch das array info[80].
-Hier werden Fehler und Anmerkungen und return Werte von upstream commands plaziert.
-Mehr zu diesen unter Commands.
+Every packet has an individual id and timestamp.
+These are followed by some sensor data.
+Power is the voltage and current of the battery.
+The char info[80] will save errors and infos about the programms running on the microcontroller as well as return values of the commands.
 
 #### Commands
-Commands können verwendet werden um daten zu überschreieben oder auszulesen.
-Hier die allgemeine Syntax:
+ommands can be used from the groundstation to read or change data on the payload.
+This is the typical Syntax:
 ```
 type/value:||char      | char      | char      | ":"       | char[16] | "\r" |
 function:  ||Command_A | Command_B | Command_C | Seperator | Param    | end
