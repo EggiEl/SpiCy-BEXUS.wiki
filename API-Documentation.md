@@ -127,4 +127,7 @@ GET https://localhost:8000/storedData_latest/Sensor1/6602a19c2d76cc5bcd9ede51
 ### Usage in UI
 This endpoint should be utilized to retrieve sensor data newer than the specified header ID in the UI component for real-time updates or data synchronization purposes.
 
+![image](https://github.com/EggiEl/SpiCy-BEXUS/assets/116878106/e05f6ef2-d569-4dd1-bf34-c91dd9a48779)
+
+
 
