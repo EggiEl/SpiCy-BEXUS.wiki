@@ -85,3 +85,46 @@ When mounting the UI component at the start of the experiment or when handling U
 
 ### Image Reference
 ![Sensor Image](https://github.com/EggiEl/SpiCy-BEXUS/assets/116878106/a09f3fda-50d2-49d3-abc0-431b924f79cc)
+
+## Endpoint: `/storedData_latest/:sensorname/:id`
+
+```bash
+GET /storedData_latest/:sensorname/:id
+```
+
+### Response
+The response is a JSON array containing information about the sensor data newer than the specified header ID.
+
+### Example Request via Postman or other Tools 
+```bash
+GET https://localhost:8000/storedData_latest/Sensor1/6602a19c2d76cc5bcd9ede51
+```
+
+### Example Response
+```json
+[
+    {
+        "_id": "sensor_id_placeholder",
+        "temperature": temperature_value,
+        "time": "time_value",
+        "__v": 0
+    },
+    {
+        "_id": "sensor_id_placeholder",
+        "temperature": temperature_value,
+        "time": "time_value",
+        "__v": 0
+    },
+    {
+        "_id": "sensor_id_placeholder",
+        "temperature": temperature_value,
+        "time": "time_value",
+        "__v": 0
+    }
+]
+```
+
+### Usage in UI
+This endpoint should be utilized to retrieve sensor data newer than the specified header ID in the UI component for real-time updates or data synchronization purposes.
+
+
