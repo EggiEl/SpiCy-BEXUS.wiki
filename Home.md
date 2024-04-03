@@ -19,3 +19,5 @@ In the making
 
 ### Contact Us
 In the making 
+
+![](https://github.com/EggiEl/SpiCy-BEXUS/blob/main/documentation/pictures_for_wiki/ucHardware/pictures/importantNotes.png)
