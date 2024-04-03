@@ -71,27 +71,26 @@ stand 25.3.24
 # Hardware
 ### Prozessor
 
-### Up/down Link
-Ein W5500 Ethernet Chip handelt den lan link zur Groundstation.
+### Uplink/Downlink
+A W5500 Ethernet chip manages the LAN link to the ground station.
+
 ### Heating
-Die Heizelemete werden an die Batteryspannung angeschlossen.
-In Serie zu ihnen liegen PROFET smart switches, die per PWM modulation gepowert sind.
-Sie schalten langsamer als richtige MOSFETs, aber sie begrenzen im Falle eines Kurzschlusses den Strom auf 200mA und gehen dadurch nicht kaputt.
-Zur Redudanz verwene ich zusätzlich noch eine weitere PTC sicherung pro Heizelement.
+Heating elements are connected to the battery voltage. In series, PROFET smart switches controlled by PWM modulation are used. They switch slower than true MOSFETs, but limit the current to 200mA in case of a short circuit, avoiding damage. For added redundancy, an additional PTC fuse is used for each heating element.
+
 ### Power
 ![diagramm missing](https://github.com/EggiEl/SpiCy-BEXUS/blob/main/documentation/pictures_for_wiki/ucHardware/umlPowerTrain.png)
 
 ### Temperature Probes
-Hier verwebed ich NTC probes. Über einen Mutiplexer kann man mit nur einem ADC Anschluss bis zu 6 Proben auslesen.
-Eine Opamp Schaltung verstärkt die über den Spannungsteiler gewonne Spannung um den ADC berreich optimal zu nutzen.
-### Oxygen Probes
-Hier haben wir 2 Optionen:
-- die Atlas liquid oxigen probes mit I2C protokoll, die einfacher zu implemetieren sind aber keine interen Temperatursensoren haben.
-- die Pre Saints proben, die über RS-486 communizieren weshalb die Kommunikation deutlich komplexer ausfällt. Sie besitze interene Temperature probes, sind aber auch deutlich teurer
-Hardware für beide Protokolle sind verbaut, ein Wechsel ist jederzeit möglich.
+NTC probes are used, and with a multiplexer, it's possible to read up to six probes using just one ADC connection. An operational amplifier circuit amplifies the voltage drop across the voltage divider to optimally use the ADC range.
 
-## Circuit diagramms
-Mit rotem X durchgestrichene Elemente sind nicht auf der Platine und nur zur Vollständigkeit/ dem Verständnis wegen eingezeichnet.
+### Oxygen Probes
+Two options are available:
+- Atlas liquid oxygen probes with an I2C protocol are easier to implement but lack internal temperature sensors.
+- PreSens probes communicate via RS-485, which makes communication more complex. They include internal temperature probes, but are significantly more expensive. 
+Hardware for both protocols is installed, allowing for easy switching between them.
+
+## Circuit Diagrams
+Elements crossed out with a red X are not on the board and are included only for completeness and understanding.
 ![-circuit diagramm missing](https://github.com/EggiEl/SpiCy-BEXUS/blob/main/documentation/pictures_for_wiki/ucHardware/pictures/Motherboard_V4_25_3_24-1.png)
 ![-circuit diagramm missing](https://github.com/EggiEl/SpiCy-BEXUS/blob/main/documentation/pictures_for_wiki/ucHardware/pictures/Motherboard_V4_25_3_24-2.png)
 ![-circuit diagramm missing](https://github.com/EggiEl/SpiCy-BEXUS/blob/main/documentation/pictures_for_wiki/ucHardware/pictures/Motherboard_V4_25_3_24-3.png)
@@ -99,4 +98,3 @@ Mit rotem X durchgestrichene Elemente sind nicht auf der Platine und nur zur Vol
 ![-circuit diagramm missing](https://github.com/EggiEl/SpiCy-BEXUS/blob/main/documentation/pictures_for_wiki/ucHardware/pictures/Motherboard_V4_25_3_24-5.png)
 ![-circuit diagramm missing](https://github.com/EggiEl/SpiCy-BEXUS/blob/main/documentation/pictures_for_wiki/ucHardware/pictures/Motherboard_V4_25_3_24-6.png)
 ![-circuit diagramm missing](https://github.com/EggiEl/SpiCy-BEXUS/blob/main/documentation/pictures_for_wiki/ucHardware/pictures/Motherboard_V4_25_3_24-7.png)
-stand 25.3.2024
