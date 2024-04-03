@@ -5,7 +5,7 @@
   <img src="https://github.com/EggiEl/SpiCy-BEXUS/assets/116878106/08365e77-103b-4f04-b553-e8f0b83dc27b" width="300" alt="SpiCy-BEXUS Logo">
 </p>
 
-
+![](https://github.com/EggiEl/SpiCy-BEXUS/blob/main/documentation/pictures_for_wiki/ucHardware/pictures/importantNotes.png)
 
 
 ### About
@@ -19,5 +19,3 @@ In the making
 
 ### Contact Us
 In the making 
-
-![](https://github.com/EggiEl/SpiCy-BEXUS/blob/main/documentation/pictures_for_wiki/ucHardware/pictures/importantNotes.png)
