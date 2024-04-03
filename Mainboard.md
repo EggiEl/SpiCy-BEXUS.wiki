@@ -80,7 +80,7 @@ Sie schalten langsamer als richtige MOSFETs, aber sie begrenzen im Falle eines K
 Zur Redudanz verwene ich zusätzlich noch eine weitere PTC sicherung pro Heizelement.
 ### Power
 Die ca.30V der Battery werden per Buck converter zu 6V runtergeregelt und diese dann per LDO regulators zu 3V3 und 5V gewandelt.
-![diagramm missing](documentation\pictures_for_wiki\ucHardware\umlPowerTrain.png)
+![diagramm missing](https://github.com/EggiEl/SpiCy-BEXUS/blob/main/documentation\pictures_for_wiki\ucHardware\umlPowerTrain.png)
 ### Temperature Probes
 Hier verwebed ich NTC probes. Über einen Mutiplexer kann man mit nur einem ADC Anschluss bis zu 6 Proben auslesen.
 Eine Opamp Schaltung verstärkt die über den Spannungsteiler gewonne Spannung um den ADC berreich optimal zu nutzen.
