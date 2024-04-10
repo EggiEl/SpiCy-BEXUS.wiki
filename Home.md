@@ -8,8 +8,7 @@
 ![](https://github.com/EggiEl/SpiCy-BEXUS/blob/main/documentation/pictures_for_wiki/ucHardware/pictures/importantNotes.png)
 
 ### Overall Software architecture for groundstation: 
-![image](https://github.com/EggiEl/SpiCy-BEXUS/assets/116878106/0acd2f37-eb2e-4f9f-bdfc-1f39a5b1f669)
-
+![image](https://github.com/EggiEl/SpiCy-BEXUS/assets/116878106/e7874850-dd7b-40af-bfa8-92780d7d8c79)
 
 
 ### About
