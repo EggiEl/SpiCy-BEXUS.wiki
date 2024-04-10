@@ -7,6 +7,10 @@
 
 ![](https://github.com/EggiEl/SpiCy-BEXUS/blob/main/documentation/pictures_for_wiki/ucHardware/pictures/importantNotes.png)
 
+### Overall Software architecture for groundstation: 
+![image](https://github.com/EggiEl/SpiCy-BEXUS/assets/116878106/0acd2f37-eb2e-4f9f-bdfc-1f39a5b1f669)
+
+
 
 ### About
 This is the official GitHub repository of the SpiCy-BEXUS team, dedicated to code sharing and documentation for our project.
