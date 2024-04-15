@@ -70,7 +70,7 @@ stand 25.3.24
 
 # Hardware
 ### Prozessor
-
+RP2040 is a 32-bit dual ARM Cortex-M0+ microcontroller by Raspberry Pi Ltd. In January 2021, it was released as part of the Raspberry Pi Picoboard.
 ### Uplink/Downlink
 A W5500 Ethernet chip manages the LAN link to the ground station.
 
