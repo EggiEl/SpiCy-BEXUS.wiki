@@ -39,7 +39,7 @@ Power is the voltage and current of the battery.
 The char info[80] will save errors and infos about the programms running on the microcontroller as well as return values of the commands.
 
 #### Commands
-ommands can be used from the groundstation to read or change data on the payload.
+Commands can be used from the groundstation to read or change data on the payload.
 This is the typical Syntax:
 ```
 type/value:||char      | char      | char      | ":"       | char[16] | "\r" |
