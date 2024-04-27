@@ -19,3 +19,5 @@ check - Deine Dateien zur Sicherung hinzufügen
 uncheck - Erlaube nur das manuelle ...
 
 Click on: Jetzt sichern
+
+END
