@@ -2,6 +2,7 @@
 
 # Software
 </summary>
+
 All code running on the Microcontroller is written in C/C++.
 Currently i am using the arduino ide with pico arduino packages, but i am planning to change to pico SDK for reliability purposes.
 ### Multithreading
@@ -70,9 +71,13 @@ Disable:
 ## UML Diagramm
 ![uml missing](https://github.com/EggiEl/SpiCy-BEXUS/blob/main/documentation/pictures_for_wiki/uCSoftware/UML.png)
 stand 25.3.24
-
 </details>
+
+<details><summary>
+
 # Hardware
+</summary>
+
 ### Prozessor
 RP2040 is a 32-bit dual ARM Cortex-M0+ microcontroller by Raspberry Pi Ltd. In January 2021, it was released as part of the Raspberry Pi Picoboard.
 ### Uplink/Downlink
@@ -92,8 +97,12 @@ Two options are available:
 - Atlas liquid oxygen probes with an I2C protocol are easier to implement but lack internal temperature sensors.
 - PreSens probes communicate via RS-485, which makes communication more complex. They include internal temperature probes, but are significantly more expensive. 
 Hardware for both protocols is installed, allowing for easy switching between them.
+</details>
+
+<details><summary>
 
 ## Circuit Diagrams
+</summary>
 Elements crossed out with a red X are not on the board and are included only for completeness and understanding.
 ![-circuit diagramm missing](https://github.com/EggiEl/SpiCy-BEXUS/blob/main/documentation/pictures_for_wiki/ucHardware/pictures/Motherboard_V4_25_3_24-1.png)
 ![-circuit diagramm missing](https://github.com/EggiEl/SpiCy-BEXUS/blob/main/documentation/pictures_for_wiki/ucHardware/pictures/Motherboard_V4_25_3_24-2.png)
@@ -102,3 +111,4 @@ Elements crossed out with a red X are not on the board and are included only for
 ![-circuit diagramm missing](https://github.com/EggiEl/SpiCy-BEXUS/blob/main/documentation/pictures_for_wiki/ucHardware/pictures/Motherboard_V4_25_3_24-5.png)
 ![-circuit diagramm missing](https://github.com/EggiEl/SpiCy-BEXUS/blob/main/documentation/pictures_for_wiki/ucHardware/pictures/Motherboard_V4_25_3_24-6.png)
 ![-circuit diagramm missing](https://github.com/EggiEl/SpiCy-BEXUS/blob/main/documentation/pictures_for_wiki/ucHardware/pictures/Motherboard_V4_25_3_24-7.png)
+</details>
