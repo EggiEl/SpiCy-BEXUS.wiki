@@ -103,6 +103,7 @@ Hardware for both protocols is installed, allowing for easy switching between th
 
 ## Circuit Diagrams
 </summary>
+
 Elements crossed out with a red X are not on the board and are included only for completeness and understanding.
 ![-circuit diagramm missing](https://github.com/EggiEl/SpiCy-BEXUS/blob/main/documentation/pictures_for_wiki/ucHardware/pictures/Motherboard_V4_25_3_24-1.png)
 ![-circuit diagramm missing](https://github.com/EggiEl/SpiCy-BEXUS/blob/main/documentation/pictures_for_wiki/ucHardware/pictures/Motherboard_V4_25_3_24-2.png)
