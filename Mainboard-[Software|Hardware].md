@@ -1,4 +1,6 @@
+<details><summary>
 # Software
+</summary>
 All code running on the Microcontroller is written in C/C++.
 Currently i am using the arduino ide with pico arduino packages, but i am planning to change to pico SDK for reliability purposes.
 ### Multithreading
@@ -68,6 +70,7 @@ Disable:
 ![uml missing](https://github.com/EggiEl/SpiCy-BEXUS/blob/main/documentation/pictures_for_wiki/uCSoftware/UML.png)
 stand 25.3.24
 
+</details>
 # Hardware
 ### Prozessor
 RP2040 is a 32-bit dual ARM Cortex-M0+ microcontroller by Raspberry Pi Ltd. In January 2021, it was released as part of the Raspberry Pi Picoboard.
