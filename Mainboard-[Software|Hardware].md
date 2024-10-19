@@ -1,3 +1,5 @@
+<img src="https://github.com/EggiEl/SpiCy-BEXUS/blob/main/documentation/pictures_for_wiki/ucHardware/pictures/IMG-20241007-WA0015.jpg" width="300" />
+
 <details><summary>
 
 # Software
