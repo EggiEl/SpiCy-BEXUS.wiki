@@ -48,8 +48,5 @@ Project SpiCy intends to capitalize on the cyanobacterial ability to produce oxy
 
 This github documents the technical side of things.
 
-### Wiki Navigation
-
-
 ### Contact Us
 Take a look at our [Website](https://spicybexus.de/)
