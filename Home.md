@@ -52,4 +52,4 @@ This github documents the technical side of things.
 
 
 ### Contact Us
-In the making 
+Take a look at our [Website](https://spicybexus.de/)
